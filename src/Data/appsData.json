@@ -1,0 +1,146 @@
+[
+  {
+    "id": 1,
+    "image": "https://i.ibb.co/qCpX2Nw/forest.jpg",
+    "title": "Forest: Focus For Productivity",
+    "companyName": "Seekrtech",
+    "description": "Stay focused and be present with Forest, a gamified productivity app.",
+    "size": 45,
+    "reviews": 1200000,
+    "ratingAvg": 4.9,
+    "downloads": 9000000,
+    "ratings": [
+      { "name": "1 star", "count": 1000 },
+      { "name": "2 star", "count": 2000 },
+      { "name": "3 star", "count": 3000 },
+      { "name": "4 star", "count": 20000 },
+      { "name": "5 star", "count": 95000 }
+    ]
+  },
+  {
+    "id": 2,
+    "image": "https://i.ibb.co/sHHRzmx/smplan.jpg",
+    "title": "SmPlan: ToDo List With Reminder",
+    "companyName": "SmApps Ltd",
+    "description": "Smart planning and reminder system for your daily tasks.",
+    "size": 30,
+    "reviews": 540000,
+    "ratingAvg": 4.8,
+    "downloads": 8000000,
+    "ratings": [
+      { "name": "1 star", "count": 500 },
+      { "name": "2 star", "count": 1000 },
+      { "name": "3 star", "count": 2000 },
+      { "name": "4 star", "count": 15000 },
+      { "name": "5 star", "count": 87000 }
+    ]
+  },
+  {
+    "id": 3,
+    "image": "https://i.ibb.co/NYtQzqM/flip.jpg",
+    "title": "FLIP - Focus Timer For Study",
+    "companyName": "Rinasoft Inc",
+    "description": "A timer app that helps you stay focused and manage study sessions effectively.",
+    "size": 42,
+    "reviews": 800000,
+    "ratingAvg": 4.7,
+    "downloads": 7500000,
+    "ratings": [
+      { "name": "1 star", "count": 600 },
+      { "name": "2 star", "count": 1500 },
+      { "name": "3 star", "count": 3000 },
+      { "name": "4 star", "count": 20000 },
+      { "name": "5 star", "count": 70000 }
+    ]
+  },
+  {
+    "id": 4,
+    "image": "https://i.ibb.co/6N5Pbx4/pomocat.jpg",
+    "title": "Pomocat - Cute Pomodoro Timer",
+    "companyName": "Pomocat Studio",
+    "description": "Adorable cat-themed Pomodoro timer that keeps you motivated.",
+    "size": 33,
+    "reviews": 420000,
+    "ratingAvg": 4.9,
+    "downloads": 9000000,
+    "ratings": [
+      { "name": "1 star", "count": 400 },
+      { "name": "2 star", "count": 800 },
+      { "name": "3 star", "count": 2000 },
+      { "name": "4 star", "count": 14000 },
+      { "name": "5 star", "count": 93000 }
+    ]
+  },
+  {
+    "id": 5,
+    "image": "https://i.ibb.co/1Tk0jLf/timeplanner.jpg",
+    "title": "Time Planner: Schedule & Tasks",
+    "companyName": "TimeWorks",
+    "description": "Organize your time efficiently with this elegant planner.",
+    "size": 25,
+    "reviews": 300000,
+    "ratingAvg": 4.8,
+    "downloads": 7200000,
+    "ratings": [
+      { "name": "1 star", "count": 800 },
+      { "name": "2 star", "count": 1200 },
+      { "name": "3 star", "count": 2500 },
+      { "name": "4 star", "count": 16000 },
+      { "name": "5 star", "count": 85000 }
+    ]
+  },
+  {
+    "id": 6,
+    "image": "https://i.ibb.co/hMrkNnM/morning.jpg",
+    "title": "Morning Habits - Daily Routine",
+    "companyName": "GoodStart",
+    "description": "Build healthy morning habits and boost your productivity.",
+    "size": 38,
+    "reviews": 280000,
+    "ratingAvg": 4.6,
+    "downloads": 7000000,
+    "ratings": [
+      { "name": "1 star", "count": 700 },
+      { "name": "2 star", "count": 1500 },
+      { "name": "3 star", "count": 2200 },
+      { "name": "4 star", "count": 14000 },
+      { "name": "5 star", "count": 75000 }
+    ]
+  },
+  {
+    "id": 7,
+    "image": "https://i.ibb.co/BnD4yG7/focusplant.jpg",
+    "title": "Focus Plant: Pomodoro Forest",
+    "companyName": "Seekrtech",
+    "description": "Grow trees and stay productive with the Focus Plant app.",
+    "size": 41,
+    "reviews": 600000,
+    "ratingAvg": 4.8,
+    "downloads": 8900000,
+    "ratings": [
+      { "name": "1 star", "count": 800 },
+      { "name": "2 star", "count": 1000 },
+      { "name": "3 star", "count": 2500 },
+      { "name": "4 star", "count": 19000 },
+      { "name": "5 star", "count": 89000 }
+    ]
+  },
+  {
+    "id": 8,
+    "image": "https://i.ibb.co/DLQX2wB/alarmy.jpg",
+    "title": "Alarmy - Alarm Clock & Sleep",
+    "companyName": "Delight Room",
+    "description": "Wake up smarter with Alarmy, the most effective alarm clock.",
+    "size": 50,
+    "reviews": 800000,
+    "ratingAvg": 4.9,
+    "downloads": 10000000,
+    "ratings": [
+      { "name": "1 star", "count": 1200 },
+      { "name": "2 star", "count": 1500 },
+      { "name": "3 star", "count": 2500 },
+      { "name": "4 star", "count": 16000 },
+      { "name": "5 star", "count": 92000 }
+    ]
+  }
+]

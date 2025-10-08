@@ -1,0 +1,90 @@
+[
+  {
+    "id": 1,
+    "image": "data:image/webp;base64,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",
+    "title": "Forest: Focus For Productivity",
+    "companyName": "SeekrTech",
+    "description": "Stay focused and plant virtual trees while working.",
+    "size": 150,
+    "reviews": 21000,
+    "ratingAvg": 4.8,
+    "downloads": 9000000
+  },
+  {
+    "id": 2,
+    "image": "https://play-lh.googleusercontent.com/6yT8JfjY4ESEu69QpxHxjhyVhIoPgpbol1t4hEgfiBcGP0gy35ez0NvxyARrq5VPcGU",
+    "title": "SmPlan: ToDo List With Reminder",
+    "companyName": "SmartSoft",
+    "description": "A smart way to plan your daily tasks efficiently.",
+    "size": 110,
+    "reviews": 15800,
+    "ratingAvg": 4.7,
+    "downloads": 7500000
+  },
+  {
+    "id": 3,
+    "image": "https://i.ibb.co/qYfR0n6/flip.png",
+    "title": "FLIP - Focus Timer For Study",
+    "companyName": "Rinasoft",
+    "description": "Boost study focus with smart Pomodoro sessions.",
+    "size": 180,
+    "reviews": 22000,
+    "ratingAvg": 4.9,
+    "downloads": 8500000
+  },
+  {
+    "id": 4,
+    "image": "https://i.ibb.co/6FDVw2v/pomocat.png",
+    "title": "Pomocat - Cute Pomodoro Timer",
+    "companyName": "CatDev",
+    "description": "Adorable cats motivate your productivity.",
+    "size": 130,
+    "reviews": 12500,
+    "ratingAvg": 4.6,
+    "downloads": 5600000
+  },
+  {
+    "id": 5,
+    "image": "https://i.ibb.co/KbZs5rL/timeplanner.png",
+    "title": "Time Planner: Schedule & Tasks",
+    "companyName": "DreamTeam",
+    "description": "Organize your time like a pro.",
+    "size": 145,
+    "reviews": 18000,
+    "ratingAvg": 4.8,
+    "downloads": 6300000
+  },
+  {
+    "id": 6,
+    "image": "https://i.ibb.co/6RDyzvv/morninghabits.png",
+    "title": "Morning Habits - Daily Routine",
+    "companyName": "WellMind",
+    "description": "Build positive habits and boost productivity.",
+    "size": 170,
+    "reviews": 20000,
+    "ratingAvg": 4.9,
+    "downloads": 7200000
+  },
+  {
+    "id": 7,
+    "image": "https://i.ibb.co/XWMWmFn/focusplant.png",
+    "title": "Focus Plant: Pomodoro Forest",
+    "companyName": "Shikudo",
+    "description": "Grow plants while focusing on your goals.",
+    "size": 120,
+    "reviews": 19000,
+    "ratingAvg": 4.8,
+    "downloads": 8000000
+  },
+  {
+    "id": 8,
+    "image": "https://i.ibb.co/9ZtNR9B/alarmy.png",
+    "title": "Alarmy - Alarm Clock & Sleep",
+    "companyName": "Delight Room",
+    "description": "Wake up smarter with Alarmy challenges.",
+    "size": 100,
+    "reviews": 23000,
+    "ratingAvg": 4.9,
+    "downloads": 9500000
+  }
+]
